@@ -1,0 +1,11 @@
+{
+  "name": "wally",
+  "version": "1.0.0",
+  "description": "a cozy chat friend",
+  "scripts": {
+    "dev": "node api/chat.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  }
+}
